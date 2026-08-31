@@ -1,62 +1,182 @@
-# Vehicle Service Management System
+# 🚗 Vehicle Service Management System
 
-A Java 21 + Swing + MySQL + JDBC desktop application using OOP, DAO, MVC-like separation and DSA.
+A **Java 21 desktop application** developed using **Java Swing, MySQL, and JDBC** to streamline vehicle service center operations, including customer management, vehicle management, mechanic assignment, service tracking, and billing.
 
-## Project structure
+The project applies **Object-Oriented Programming (OOP), DAO architecture, MVC-like separation, JDBC connectivity, and Data Structures & Algorithms (DSA)**.
 
-- `src/model` - entity/model classes
-- `src/dao` - JDBC/DAO classes
-- `src/gui` - Swing UI
-- `src/dsa` - Queue, searching and merge-sort examples
-- `src/Main.java` - application entry point
-- `database.sql` - complete database schema + sample data
-- `pom.xml` - Maven dependency for MySQL Connector/J
+## ✨ Key Features
 
-## Before running
+* 🔐 Admin and Customer login
+* 👥 Customer management
+* 🚘 Vehicle management
+* 🔧 Mechanic management
+* 🛠️ Vehicle service booking
+* 📋 Service request tracking
+* 👨‍🔧 Mechanic assignment
+* 🧾 Billing management
+* 🔎 Customer search using Linear Search
+* 📊 Bill sorting using Merge Sort
+* 🔄 Service request processing using Queue
+* 🗄️ MySQL database integration using JDBC
 
-1. Install JDK 21.
-2. Install MySQL Server and MySQL Workbench (or another MySQL client).
-3. Open `database.sql` and run the whole script in MySQL.
-4. Open `src/dao/DBConnection.java`.
-5. Change:
-   `USER = "root";`
-   `PASSWORD = "root";`
-   to your actual MySQL credentials.
-6. In IntelliJ IDEA, choose **File > Open** and select this project folder.
-7. IntelliJ should detect `pom.xml` and download MySQL Connector/J automatically.
-8. Make sure the project SDK is Java 21.
-9. Run `Main.java`.
+## 🛠️ Technologies Used
 
-## Sample logins
+* **Java 21**
+* **Java Swing**
+* **MySQL**
+* **JDBC**
+* **Maven**
+* **OOP**
+* **DAO Architecture**
+* **Data Structures & Algorithms**
 
-Admin:
-- Username: `admin`
-- Password: `admin123`
+## 🏗️ Project Architecture
 
-Customer:
-- Email: `arun@gmail.com`
-- Password: `1234`
+The application follows an **MVC-like structure** with a DAO layer for database operations.
 
-Other customer:
-- Email: `meena@gmail.com`
-- Password: `1234`
+```text
+GUI
+ │
+ ▼
+DAO Layer
+ │
+ ▼
+JDBC
+ │
+ ▼
+MySQL Database
 
-## Maven command line
+DSA
+ ├── Queue
+ ├── Linear Search
+ └── Merge Sort
+```
 
-From the project root:
-`mvn clean compile`
-then:
-`mvn exec:java`
+## 📂 Project Structure
 
-## MySQL Connector/J without Maven
+```text
+VehicleServiceManagementSystem/
+│
+├── src/
+│   ├── model/
+│   │   └── Model / Entity Classes
+│   │
+│   ├── dao/
+│   │   └── JDBC / DAO Classes
+│   │
+│   ├── gui/
+│   │   └── Swing User Interface
+│   │
+│   ├── dsa/
+│   │   ├── ServiceQueue.java
+│   │   ├── CustomerSearch.java
+│   │   └── BillSorter.java
+│   │
+│   └── Main.java
+│
+├── database.sql
+├── pom.xml
+└── README.md
+```
 
-If you do not want Maven, download MySQL Connector/J from the official MySQL website and add the JAR through:
-File > Project Structure > Libraries > + > Java.
-Then mark `src` as Sources Root.
+## 🧠 DSA Implementation
 
-## Notes
+### Queue
 
-- Passwords are stored as plain text only for this academic/demo project. A production system should use salted password hashing.
+The `ServiceQueue` component demonstrates **FIFO (First In, First Out)** processing of service requests.
+
+### Linear Search
+
+The `CustomerSearch` component demonstrates sequential searching of customer records.
+
+### Merge Sort
+
+The `BillSorter` component demonstrates sorting billing records using the Merge Sort algorithm.
+
+## 🗄️ Database
+
+The application uses **MySQL** for storing and managing:
+
+* Customer information
+* Vehicle information
+* Mechanic information
+* Service requests
+* Billing information
+
+**JDBC** is used for communication between the Java application and MySQL database.
+
+## ⚙️ Requirements
+
+* JDK 21
+* MySQL Server
+* MySQL Workbench
+* IntelliJ IDEA
+* Maven
+
+## 🚀 Setup & Execution
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/shibinas854-glitch/Shibi.git
+```
+
+### 2. Configure the Database
+
+Run the provided:
+
+```text
+database.sql
+```
+
+script in MySQL Workbench.
+
+### 3. Configure Database Connection
+
+Update the MySQL credentials in:
+
+```text
+src/dao/DBConnection.java
+```
+
+### 4. Build the Project
+
+```bash
+mvn clean compile
+```
+
+### 5. Run the Application
+
+Run:
+
+```text
+src/Main.java
+```
+
+## 🎯 Project Outcomes
+
+The project provided practical experience in:
+
+* Java desktop application development
+* Object-Oriented Programming
+* GUI development using Java Swing
+* MySQL database management
+* JDBC connectivity
+* DAO-based architecture
+* CRUD operations
+* Data Structures and Algorithms
+* Team-based software development
+
+## 🔮 Future Enhancements
+
+* Secure password hashing
+* Service appointment scheduling
+* Vehicle service history
+* PDF bill generation
+* Email/SMS notifications
+* Advanced service analytics
+* Improved dashboard and reporting
+only for this academic/demo project. A production system should use salted password hashing.
 - The connection settings are intentionally kept in one class (`DBConnection.java`) so they are easy to change.
 - `ServiceQueue` demonstrates FIFO service-request handling.
 - `CustomerSearch` demonstrates linear searching.
