@@ -1,4 +1,4 @@
-# 🚗 Vehicle Service Management System
+# 🚗 Vehicle Maintenance Management System
 
 A **Java 21 desktop application** developed using **Java Swing, MySQL, and JDBC** to streamline vehicle service center operations, including customer management, vehicle management, mechanic assignment, service tracking, and billing.
 
@@ -55,7 +55,7 @@ DSA
 ## 📂 Project Structure
 
 ```text
-VehicleServiceManagementSystem/
+VehicleMaintenanceManagementSystem/
 │
 ├── src/
 │   ├── model/
